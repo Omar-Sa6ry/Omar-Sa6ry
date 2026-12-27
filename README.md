@@ -1,8 +1,12 @@
 <div align="center">
 
+<p align="center">
+  <img src="./omar.gif" width="100%" alt="Omar Sabry - Backend Software Engineer" />
+</p>
+
 <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25">, I'm Omar Sabry</h1>
 
-### Software Engineer | Distributed Systems · Go · NestJS · Microservices
+### Backend Software Engineer | Distributed Systems · Go · NestJS · Microservices
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=180&section=header&text=Building%20Resilient%20Distributed%20Systems&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header Banner" />
@@ -10,7 +14,7 @@
 
 <p align="center">
   <a href="https://omarsabry.vercel.app/">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=1800&color=38BDF8&center=true&vCenter=true&width=780&lines=Software+Engineer+%7C+2%2B+Years+Architecting+Distributed+Systems;10-Microservice+Ecosystem+%40+10%2C000%2B+Users+%26+99.9%25+Uptime;Go+%7C+NestJS+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+ClickHouse;Kafka+%7C+RabbitMQ+(DLX)+%7C+NATS+JetStream+(%3C15ms);Saga+Orchestration+%7C+Transactional+Outbox+%7C+Apollo+Federation;Author+of+%40bts-soft%2Fcore+NPM+Infrastructure+Ecosystem" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=1800&color=38BDF8&center=true&vCenter=true&width=780&lines=Backend+Software+Engineer+%7C+2%2B+Years+Architecting+Distributed+Systems;10-Microservice+Ecosystem+%40+10%2C000%2B+Users+%26+99.9%25+Uptime;Go+%7C+NestJS+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+ClickHouse;Kafka+%7C+RabbitMQ+(DLX)+%7C+NATS+JetStream+(%3C15ms);Saga+Orchestration+%7C+Transactional+Outbox+%7C+Apollo+Federation;Author+of+%40bts-soft%2Fcore+NPM+Infrastructure+Ecosystem" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,8 +25,8 @@
   <a href="https://github.com/Omar-Sa6ry?tab=repositories">
     <img src="https://img.shields.io/github/stars/Omar-Sa6ry?style=for-the-badge&logo=github&color=F59E0B&labelColor=030407&label=Total+Stars" alt="GitHub Stars" />
   </a>
-  <a href="https://github.com/Omar-Sa6ry?tab=repositories">
-    <img src="https://img.shields.io/badge/Open_Source_Projects-2_Ecosystems-10B981?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=030407" alt="Open Source Projects" />
+  <a href="https://www.npmjs.com/~omarsabry">
+    <img src="https://img.shields.io/badge/NPM_Packages-10%2B_Published-10B981?style=for-the-badge&logo=npm&logoColor=white&labelColor=030407" alt="NPM Packages" />
   </a>
     <a href="https://github.com/Omar-Sa6ry?tab=followers">
     <img src="https://img.shields.io/github/followers/Omar-Sa6ry?style=for-the-badge&logo=github&color=38BDF8&labelColor=030407&label=Followers" alt="GitHub Followers" />
@@ -31,11 +35,13 @@
 
 <p align="center">
   <a href="https://omarsabry.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-1558C9?style=for-the-badge&logo=googlechrome&logoColor=white" height="34" alt="Portfolio" /></a>
+  <a href="https://github.com/Omar-Sa6ry"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="34" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/omarsa6ry/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn" /></a>
-  <a href="https://www.npmjs.com/package/@bts-soft/core"><img src="https://img.shields.io/badge/NPM_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" height="34" alt="NPM Package" /></a>
+  <a href="https://www.npmjs.com/~omarsabry"><img src="https://img.shields.io/badge/NPM_Profile-CB3837?style=for-the-badge&logo=npm&logoColor=white" height="34" alt="NPM Profile" /></a>
   <a href="https://leetcode.com/u/omarsa6ry/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="34" alt="LeetCode" /></a>
   <a href="mailto:omarsabry.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Email" /></a>
   <a href="https://wa.me/201091854368"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="34" alt="WhatsApp" /></a>
+  <a href="tel:+201091854368"><img src="https://img.shields.io/badge/Phone-+201091854368-0F172A?style=for-the-badge&logo=phone&logoColor=white" height="34" alt="Phone" /></a>
 </p>
 </div>
 
@@ -45,7 +51,7 @@
 
 ## ⚡ Executive Summary
 
-Software Engineer with 2+ years of production experience architecting high-throughput distributed systems, polyglot microservices, and resilient cloud backends.
+Backend Software Engineer with 2+ years of production experience architecting high-throughput distributed systems, polyglot microservices, and resilient cloud backends.
 
 - **High-Throughput Scale:** Architected and deployed production backends supporting 10,000+ concurrent users with 99.9% uptime and sub-15ms telemetry latency.
 - **Open Source Author:** Creator and maintainer of **[@bts-soft/core](https://www.npmjs.com/package/@bts-soft/core)** — an enterprise-grade modular NestJS infrastructure framework on npm, providing distributed Redis caching, BullMQ notification queues, composite validation, and SQLi guardrails.
@@ -241,7 +247,19 @@ _High-Performance EdTech Ecosystem Serving 10,000+ Concurrent Users_
 
  <p align="center">   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="Divider" /> </p>
 
+## 📈 Engineering Activity
 
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Omar-Sa6ry&theme=tokyonight&hide_border=true&stroke=38bdf8&ring=38bdf8&fire=f59e0b&currStreakNum=38bdf8&sideNums=38bdf8&dates=94a3b8&background=030407&date_format=j%20M%5B%20Y%5D&v=2" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omar-Sa6ry/Omar-Sa6ry/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Omar-Sa6ry/Omar-Sa6ry/output/snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Omar-Sa6ry/Omar-Sa6ry/output/snake.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -249,6 +267,8 @@ _High-Performance EdTech Ecosystem Serving 10,000+ Concurrent Users_
   </a>
 </p>
 
+ <p align="center">   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="Divider" /> </p>
+
 <div align="center">
-  <p align="center"><sub>© Omar Sabry — Software Engineer</sub></p>
+  <p align="center"><sub>© Omar Sabry — Backend Software Engineer</sub></p>
 </div>
