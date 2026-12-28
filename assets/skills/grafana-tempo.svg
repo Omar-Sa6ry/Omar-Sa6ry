@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="80" height="80" rx="19" fill="#242938"/>
+    <rect x="18" y="20" width="44" height="5.5" rx="2.5" fill="#F46800"/>
+    <rect x="26" y="30" width="28" height="5.5" rx="2.5" fill="#FB923C"/>
+    <rect x="34" y="40" width="24" height="5.5" rx="2.5" fill="#FDBA74"/>
+    <text x="40" y="65" fill="#E6EDF3" font-size="9" font-weight="700" text-anchor="middle">Grafana Tempo</text>
+</svg>

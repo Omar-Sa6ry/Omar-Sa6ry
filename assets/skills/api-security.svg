@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="80" height="80" rx="19" fill="#0F4C3A"/>
+    <path d="M40 16L54 22V34C54 42.5 48 48.5 40 51C32 48.5 26 42.5 26 34V22L40 16Z" stroke="#34D399" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M35 33L38.5 36.5L46 28.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="66" fill="#FFFFFF" font-size="9.5" font-weight="700" text-anchor="middle">API Security</text>
+</svg>

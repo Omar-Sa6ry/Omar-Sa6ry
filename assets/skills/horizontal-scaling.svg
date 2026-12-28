@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="80" height="80" rx="19" fill="#242938"/>
+    <rect x="33" y="24" width="14" height="16" rx="3" fill="#22C55E"/>
+    <path d="M27 32H18M22 28L18 32L22 36M53 32H62M58 28L62 32L58 36" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="58" fill="#E6EDF3" font-size="8.6" font-weight="700" text-anchor="middle">Horizontal</text>
+    <text x="40" y="69" fill="#94A3B8" font-size="8.6" font-weight="700" text-anchor="middle">Scaling</text>
+</svg>

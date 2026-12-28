@@ -55,61 +55,115 @@ Backend Software Engineer with **2+ years of production experience** architectin
 
 ## 🛠️ Technical Stack & Competencies
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,ts,js,py,nodejs,nestjs,express,fastapi,graphql,apollo,kafka,postgres,mongodb,redis,sqlite,dynamodb,prisma,sequelize,docker,kubernetes,githubactions,aws,prometheus,grafana,nginx,git,github,postman,vitest,jest,nextjs,react,redux,html,css,sass,tailwind,bootstrap,vite,bash&theme=dark&perline=10" alt="Core Tech Stack" />
-  </a>
-</p>
-
-### 🏛️ Distributed Systems & Architecture
+#### 🏛️ Distributed Systems & Architecture
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Distributed_Systems-1558C9?style=for-the-badge" alt="Distributed Systems" />
-  <img src="https://img.shields.io/badge/Microservices-0F172A?style=for-the-badge" alt="Microservices" />
-  <img src="https://img.shields.io/badge/Event--Driven_Architecture-1558C9?style=for-the-badge" alt="Event-Driven Architecture" />
-  <img src="https://img.shields.io/badge/Distributed_Sagas-F59E0B?style=for-the-badge" alt="Distributed Sagas" />
-  <img src="https://img.shields.io/badge/Transactional_Outbox-38BDF8?style=for-the-badge" alt="Transactional Outbox" />
-  <img src="https://img.shields.io/badge/CQRS-9932CC?style=for-the-badge" alt="CQRS" />
-  <img src="https://img.shields.io/badge/Clean_%26_Hexagonal_Architecture-10B981?style=for-the-badge" alt="Clean & Hexagonal Architecture" />
-  <img src="https://img.shields.io/badge/SOLID_%26_Design_Patterns-1E293B?style=for-the-badge" alt="SOLID & Design Patterns" />
-  <img src="https://img.shields.io/badge/Horizontal_Scaling_%26_System_Design-22C55E?style=for-the-badge" alt="Horizontal Scaling & System Design" />
+  <img src="./assets/skills/distributed-systems.svg" height="48" alt="Distributed Systems" title="Distributed Systems" />&nbsp;
+  <img src="./assets/skills/microservices.svg" height="48" alt="Microservices" title="Microservices" />&nbsp;
+  <img src="./assets/skills/event-driven.svg" height="48" alt="Event-Driven Architecture" title="Event-Driven Architecture" />&nbsp;
+  <img src="./assets/skills/distributed-sagas.svg" height="48" alt="Distributed Sagas" title="Distributed Sagas" />&nbsp;
+  <img src="./assets/skills/transactional-outbox.svg" height="48" alt="Transactional Outbox" title="Transactional Outbox" />&nbsp;
+  <img src="./assets/skills/cqrs.svg" height="48" alt="CQRS" title="CQRS" />&nbsp;
+  <img src="./assets/skills/clean-architecture.svg" height="48" alt="Clean Architecture" title="Clean Architecture" />&nbsp;
+  <img src="./assets/skills/hexagonal-architecture.svg" height="48" alt="Hexagonal Architecture" title="Hexagonal Architecture" />&nbsp;
+  <img src="./assets/skills/solid-principles.svg" height="48" alt="SOLID Principles" title="SOLID Principles" />&nbsp;
+  <img src="./assets/skills/design-patterns.svg" height="48" alt="Design Patterns" title="Design Patterns" />&nbsp;
+  <img src="./assets/skills/horizontal-scaling.svg" height="48" alt="Horizontal Scaling" title="Horizontal Scaling" />&nbsp;
+  <img src="./assets/skills/system-design.svg" height="48" alt="System Design" title="System Design" />
 </p>
 
-### ⚙️ Protocols, Messaging & Specialized Backend
+#### 💻 Programming Languages & Runtimes
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Gin_(Go)-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Gin" />
-  <img src="https://img.shields.io/badge/gRPC_%2F_Protobuf-244C5A?style=for-the-badge" alt="gRPC / Protobuf" />
-  <img src="https://img.shields.io/badge/Apollo_Federation_v2-3F20BA?style=for-the-badge&logo=apollographql&logoColor=white" alt="Apollo Federation v2" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/REST_APIs_%26_API_Gateway-FF6D00?style=for-the-badge" alt="REST APIs & API Gateway" />
-  <img src="https://img.shields.io/badge/RabbitMQ_(DLX)-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-  <img src="https://img.shields.io/badge/NATS_JetStream-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS JetStream" />
-  <img src="https://img.shields.io/badge/BullMQ_%26_Pub%2FSub-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="BullMQ & Pub/Sub" />
+  <img src="https://skillicons.dev/icons?i=go,ts,js,py,nodejs&theme=dark" height="48" alt="Go, TypeScript, JavaScript, Python, Node.js" />
 </p>
 
-### 🗄️ Data, Storage, Observability & Tooling
+#### ⚙️ Backend Frameworks & Engines
 
 <p align="left">
-  <img src="https://img.shields.io/badge/ClickHouse_(OLAP)-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse" />
-  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" alt="OpenSearch" />
-  <img src="https://img.shields.io/badge/Amazon_S3_%2F_MinIO-C72C41?style=for-the-badge&logo=minio&logoColor=white" alt="Amazon S3 / MinIO" />
-  <img src="https://img.shields.io/badge/TypeORM_%2F_Mongoose_%2F_DataLoader-FE0803?style=for-the-badge" alt="TypeORM / Mongoose / DataLoader" />
-  <img src="https://img.shields.io/badge/OpenTelemetry_%26_Grafana_Tempo-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry & Grafana Tempo" />
-  <img src="https://img.shields.io/badge/Skaffold_%2F_LocalStack_%2F_GNU_Make-1558C9?style=for-the-badge" alt="Skaffold / LocalStack / GNU Make" />
-  <img src="https://img.shields.io/badge/Stripe_Payments-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe Payments" />
-  <img src="https://img.shields.io/badge/Puppeteer-00D8A2?style=for-the-badge&logo=puppeteer&logoColor=white" alt="Puppeteer" />
-  <img src="https://img.shields.io/badge/Google_Gemini_AI-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini AI" />
+  <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" height="48" alt="NestJS" title="NestJS" />&nbsp;
+  <img src="./assets/skills/gin.svg" height="48" alt="Gin (Go)" title="Gin (Go)" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=fastapi,express&theme=dark" height="48" alt="FastAPI, Express.js" />
 </p>
 
-### 🛡️ Quality Engineering, Security & Motion
+#### 🌐 Protocols, APIs & Networking
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Go_Test_%26_Testify-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go Test & Testify" />
-  <img src="https://img.shields.io/badge/Supertest_%7C_Unit_%26_E2E_Testing-10B981?style=for-the-badge" alt="Unit & E2E Testing" />
-  <img src="https://img.shields.io/badge/JWT_%26_OAuth_2.0-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT & OAuth 2.0" />
-  <img src="https://img.shields.io/badge/Rate_Limiting_%26_API_Security-F59E0B?style=for-the-badge" alt="Rate Limiting & API Security" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="./assets/skills/grpc.svg" height="48" alt="gRPC / Protobuf" title="gRPC / Protobuf" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=apollo,graphql&theme=dark" height="48" alt="Apollo Federation v2, GraphQL" />&nbsp;
+  <img src="./assets/skills/websockets.svg" height="48" alt="WebSockets" title="WebSockets" />&nbsp;
+  <img src="./assets/skills/rest-apis.svg" height="48" alt="REST APIs" title="REST APIs" />&nbsp;
+  <img src="./assets/skills/api-gateway.svg" height="48" alt="API Gateway" title="API Gateway" />
+</p>
+
+#### 📨 Message Brokers & Event Streaming
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kafka&theme=dark" height="48" alt="Apache Kafka" title="Apache Kafka" />&nbsp;
+  <img src="./assets/skills/rabbitmq.svg" height="48" alt="RabbitMQ (DLX)" title="RabbitMQ (DLX)" />&nbsp;
+  <img src="./assets/skills/nats.svg" height="48" alt="NATS JetStream" title="NATS JetStream" />&nbsp;
+  <img src="./assets/skills/bullmq.svg" height="48" alt="BullMQ" title="BullMQ" />&nbsp;
+  <img src="./assets/skills/pubsub.svg" height="48" alt="Pub/Sub" title="Pub/Sub" />
+</p>
+
+#### 🗄️ Databases, Storage & Caching
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" height="48" alt="PostgreSQL (ACID), MongoDB (2dsphere)" />&nbsp;
+  <img src="./assets/skills/clickhouse.svg" height="48" alt="ClickHouse (OLAP)" title="ClickHouse (OLAP)" />&nbsp;
+  <img src="./assets/skills/opensearch.svg" height="48" alt="OpenSearch" title="OpenSearch" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=redis,dynamodb&theme=dark" height="48" alt="Redis (Redlock), Amazon DynamoDB" />&nbsp;
+  <img src="./assets/skills/amazon-s3.svg" height="48" alt="Amazon S3" title="Amazon S3" />&nbsp;
+  <img src="./assets/skills/minio.svg" height="48" alt="MinIO" title="MinIO" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" height="48" alt="SQLite" title="SQLite" />
+</p>
+
+#### 🔧 Data Access, ORMs & Tooling
+
+<p align="left">
+  <img src="./assets/skills/typeorm.svg" height="48" alt="TypeORM" title="TypeORM" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=prisma,sequelize&theme=dark" height="48" alt="Prisma, Sequelize" />&nbsp;
+  <img src="./assets/skills/mongoose.svg" height="48" alt="Mongoose" title="Mongoose" />&nbsp;
+  <img src="./assets/skills/dataloader.svg" height="48" alt="DataLoader" title="DataLoader" />&nbsp;
+  <img src="./assets/skills/stripe.svg" height="48" alt="Stripe Payments" title="Stripe Payments" />&nbsp;
+  <img src="./assets/skills/puppeteer.svg" height="48" alt="Puppeteer" title="Puppeteer" />&nbsp;
+  <img src="./assets/skills/gemini.svg" height="48" alt="Google Gemini AI" title="Google Gemini AI" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="48" alt="Postman" title="Postman" />
+</p>
+
+#### ☁️ DevOps, Cloud & Observability
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,aws&theme=dark" height="48" alt="Docker, Kubernetes, GitHub Actions, AWS" />&nbsp;
+  <img src="./assets/skills/opentelemetry.svg" height="48" alt="OpenTelemetry" title="OpenTelemetry" />&nbsp;
+  <img src="./assets/skills/grafana-tempo.svg" height="48" alt="Grafana Tempo" title="Grafana Tempo" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" height="48" alt="Prometheus, Grafana" />&nbsp;
+  <img src="./assets/skills/skaffold.svg" height="48" alt="Skaffold" title="Skaffold" />&nbsp;
+  <img src="./assets/skills/localstack.svg" height="48" alt="LocalStack" title="LocalStack" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" height="48" alt="NGINX" title="NGINX" />&nbsp;
+  <img src="./assets/skills/gnu-make.svg" height="48" alt="GNU Make" title="GNU Make" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="48" alt="Git & GitHub" />
+</p>
+
+#### 🛡️ Quality Engineering & Security
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vitest,jest&theme=dark" height="48" alt="Vitest, Jest" />&nbsp;
+  <img src="./assets/skills/go-test.svg" height="48" alt="Go Test & Testify" title="Go Test & Testify" />&nbsp;
+  <img src="./assets/skills/supertest.svg" height="48" alt="Supertest" title="Supertest" />&nbsp;
+  <img src="./assets/skills/unit-testing.svg" height="48" alt="Unit Testing" title="Unit Testing" />&nbsp;
+  <img src="./assets/skills/e2e-testing.svg" height="48" alt="E2E Testing" title="E2E Testing" />&nbsp;
+  <img src="./assets/skills/rate-limiting.svg" height="48" alt="Rate Limiting & Locks" title="Rate Limiting & Locks" />&nbsp;
+  <img src="./assets/skills/jwt-oauth.svg" height="48" alt="JWT & OAuth 2.0" title="JWT & OAuth 2.0" />&nbsp;
+  <img src="./assets/skills/api-security.svg" height="48" alt="API Security" title="API Security" />
+</p>
+
+#### 💻 Frontend Engineering & Integration
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,redux,html,css,sass,tailwind,bootstrap&theme=dark" height="48" alt="Next.js, React, Redux, HTML5, CSS3, Sass, Tailwind, Bootstrap" />&nbsp;
+  <img src="./assets/skills/framer-motion.svg" height="48" alt="Framer Motion" title="Framer Motion" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="48" alt="Vite" title="Vite" />
 </p>
 
 <p align="center">

@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="80" height="80" rx="19" fill="#242938"/>
+    <path d="M51 28C49 22 43 19 37 20C31 21 27 26 27 32M29 36C31 42 37 45 43 44C49 43 53 38 53 32" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M47 28H52V23M33 36H28V41" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="58" fill="#E6EDF3" font-size="8.6" font-weight="700" text-anchor="middle">Distributed</text>
+    <text x="40" y="69" fill="#94A3B8" font-size="8.6" font-weight="700" text-anchor="middle">Sagas</text>
+</svg>
