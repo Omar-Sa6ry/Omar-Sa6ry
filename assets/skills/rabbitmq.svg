@@ -1,6 +1,0 @@
-<svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<rect width="80" height="80" rx="19" fill="#FF6600"/>
-    <path d="M26 16H32V29H39V16H45V29H54C56.2 29 58 30.8 58 33V45C58 47.2 56.2 49 54 49H26C23.8 49 22 47.2 22 45V18C22 16.9 22.9 16 24 16H26Z" fill="#FFFFFF"/>
-    <rect x="46" y="36" width="6" height="6" rx="1.5" fill="#FF6600"/>
-    <text x="40" y="66" fill="#FFFFFF" font-size="9" font-weight="700" text-anchor="middle">RabbitMQ DLX</text>
-</svg>

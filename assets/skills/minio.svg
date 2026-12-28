@@ -1,5 +1,0 @@
-<svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<rect width="80" height="80" rx="19" fill="#C72C41"/>
-    <text x="40" y="40" fill="#FFFFFF" font-size="18" font-weight="800" text-anchor="middle">MinIO</text>
-    <text x="40" y="60" fill="#FFE4E6" font-size="9" font-weight="700" text-anchor="middle">Object Store</text>
-</svg>
